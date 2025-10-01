@@ -1,0 +1,11 @@
+body
+{
+    background-color: pink ;
+    background-image: url("../images/merry_christmas.jpg");
+    background-size: 50% ;
+    background-repeat: no-repeat ;
+    background-position: center ;
+}
+audio {
+    display:none;
+}
